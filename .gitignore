@@ -1,0 +1,14 @@
+# Credenciales y configuración privada
+connection.txt
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de macOS
+.DS_Store
